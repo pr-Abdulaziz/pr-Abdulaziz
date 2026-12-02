@@ -5,8 +5,6 @@ I'm a final-year Computer Science student at **KFUPM** (AI & Machine Learning co
 - 🔬 **Research track**: vision-language models, X-ray instance segmentation, and Arabic NLP, with evaluation that is measurable and reproducible
 - 🛠️ **Engineering track**: full-stack products with clean structure, reliable APIs, and thoughtful UX
 
-> 💡 I care about work that can be **justified with evidence**, **shipped with clarity**, and **maintained over time**.
-
 📍 Dhahran, Saudi Arabia &nbsp;·&nbsp; 🎓 KFUPM, B.Sc. expected June 2027
 
 ## 🔬 Research
