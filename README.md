@@ -1,10 +1,6 @@
 ## 🧭 About Me
 
-I'm a final-year Computer Science student at **KFUPM** (AI & Machine Learning concentration) and an undergraduate researcher in **computer vision and multimodal AI**. One question ties my research together:
-
-> 🔍 **How can we make visual AI report only what it can actually see?**
-
-KFUPM selected me for its **Emerging Professor Program**, which prepares students to return as faculty. I'm applying to PhD programs in Computer Science, fully funded by KFUPM, to work on computer vision and multimodal learning.
+I'm a final-year Computer Science student at **KFUPM** (AI & Machine Learning concentration) and an undergraduate researcher in **computer vision and multimodal AI**.
 
 - 🔬 **Research track**: vision-language models, X-ray instance segmentation, and Arabic NLP, with evaluation that is measurable and reproducible
 - 🛠️ **Engineering track**: full-stack products with clean structure, reliable APIs, and thoughtful UX
